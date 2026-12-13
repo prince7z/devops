@@ -3,7 +3,7 @@ import autocannon from 'autocannon';
 
 export function postcanon() {
   return autocannon({
-    url: 'http://localhost:3000/push-worker',
+    url: 'http:/practice.pcodes.tech/push-worker',
     connections: 1,
     //duration: 0.01,
     count: 10,
@@ -22,7 +22,7 @@ export function postcanon() {
 
 export function getcanon() {
   return autocannon({
-    url: 'http://localhost:3000/',
+    url: 'http://practice.pcodes.tech/',
     connections: 100,
     duration: 10,
     method: 'GET',
