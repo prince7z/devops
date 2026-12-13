@@ -1,0 +1,25 @@
+{
+  "name": "worker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+    "scripts": {
+"dev": "tsx src/worker.ts",
+
+"start":" tsc && node dist/worker.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "bullmq": "^6.7.13",
+    "dotenv": "^18.0.10",
+    "ioredis": "^6.1.1",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
