@@ -35,3 +35,4 @@ export function getcanon() {
     console.log('Autocannon GET results:', result);
   });
 }
+getcanon();

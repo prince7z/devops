@@ -31,5 +31,5 @@ app.listen(port, () => {
   console.log(`Server is running on http://localhost:${port}`);
  // start the GET benchmark
    // getcanon();
-  postcanon();
+  //postcanon();
 });
