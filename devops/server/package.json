@@ -7,7 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": " tsx watch src/server.ts",
     "start": "tsc && node dist/server.js",
-    "test": ""
+    "test": "tsx watch src/test.push.ts"
   },
   "keywords": [],
   "author": "",
