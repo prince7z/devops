@@ -13,6 +13,9 @@ app.use(express.json());
 
 app.get('/', (req, res) => {
   console.log('Received GET request ',resnum);
+  // for (let i = 0; i < 1000000; i++) {
+    
+  // }
   resnum++;
   res.send('Hello, World! from server: '+server_name+'\n - Response: '+resnum);
 });
